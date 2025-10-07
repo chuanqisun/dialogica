@@ -1,0 +1,20 @@
+.connections-form {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-unit);
+}
+
+.form-status {
+  padding: var(--spacing-unit);
+  border-radius: 2px;
+}
+
+.form-status small {
+  color: var(--color-text-secondary);
+}
